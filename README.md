@@ -1,5 +1,7 @@
 # ipapi.is-mcp
 
+[![ipapi.is-mcp MCP server](https://glama.ai/mcp/servers/@NikolaiT/ipapi.is-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@NikolaiT/ipapi.is-mcp) [![ipapi.is MCP connector](https://glama.ai/mcp/connectors/is.ipapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/is.ipapi/mcp)
+
 Model Context Protocol (MCP) server and Agent Skill for [ipapi.is](https://ipapi.is/?ref=mcp) — IP intelligence built for SecOps, fraud investigation, and coding agents.
 
 Zero required runtime dependencies. Runs as:
@@ -89,6 +91,13 @@ ipapi-mcp --http --host 127.0.0.1 --port 3900
 ```
 
 See `deploy/ipapi-mcp.service` and `deploy/nginx-mcp.ipapi.is.conf` for systemd + nginx deployment.
+
+## Try Online on Glama
+
+Browse the full tool definitions, quality score, and test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector) on the Glama listings:
+
+- Source server listing: [glama.ai/mcp/servers/@NikolaiT/ipapi.is-mcp](https://glama.ai/mcp/servers/@NikolaiT/ipapi.is-mcp)
+- Hosted connector listing: [glama.ai/mcp/connectors/is.ipapi/mcp](https://glama.ai/mcp/connectors/is.ipapi/mcp)
 
 ## License
 
