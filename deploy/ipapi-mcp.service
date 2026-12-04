@@ -1,0 +1,18 @@
+[Unit]
+Description=ipapi.is Hosted Streamable HTTP MCP Server (mcp.ipapi.is)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/ipapi.is-mcp
+ExecStart=/usr/bin/node /opt/ipapi.is-mcp/bin/ipapi-mcp.js --http --host 127.0.0.1 --port 3900
+Restart=always
+RestartSec=2
+Environment=NODE_ENV=production
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

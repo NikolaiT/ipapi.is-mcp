@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.NikolaiT/ipapi-mcp",
+  "description": "IP intelligence MCP server by ipapi.is: named VPN exit nodes, proxy, Tor, datacenter, abuser feeds, reverse DNS, ASN, managed egress, and geolocation.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/NikolaiT/ipapi.is-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ipapi.is/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <IPAPI_KEY> (free 1,000/day key at https://ipapi.is/app/signup; ro_* lookup-only key recommended)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ipapi.is-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "IPAPI_KEY",
+          "description": "Your ipapi.is API key (ro_* lookup-only key recommended)",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "IPAPI_BASE_URL",
+          "description": "Optional self-hosted ipapid URL (e.g. http://127.0.0.1:3899) for air-gapped deployments",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "IPAPI_MMDB_DIR",
+          "description": "Optional path to local ipapi.is .mmdb database files for offline lookups",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

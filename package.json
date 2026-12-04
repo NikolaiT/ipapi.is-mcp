@@ -1,0 +1,45 @@
+{
+  "name": "ipapi.is-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for ipapi.is IP intelligence: VPN, proxy, Tor, datacenter, abuser, ASN, reverse DNS, and geolocation — remote Streamable HTTP, local stdio, or air-gapped self-hosted .ipdb/.mmdb",
+  "main": "src/mcp.js",
+  "bin": {
+    "ipapi-mcp": "./bin/ipapi-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/ipapi-mcp.js",
+    "start:http": "node bin/ipapi-mcp.js --http",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ipapi",
+    "ipapi.is",
+    "ip-intelligence",
+    "threat-intelligence",
+    "vpn-detection",
+    "geolocation",
+    "soc",
+    "secops",
+    "osint"
+  ],
+  "homepage": "https://ipapi.is/?ref=mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NikolaiT/ipapi.is-mcp.git"
+  },
+  "author": "ipapi.is <info@ipapi.is> (https://ipapi.is/)",
+  "license": "MIT"
+}
