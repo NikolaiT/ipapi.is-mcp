@@ -1,6 +1,7 @@
 {
   "name": "ipapi.is-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "is.ipapi/mcp",
   "description": "MCP server for ipapi.is IP intelligence: VPN, proxy, Tor, datacenter, abuser, ASN, reverse DNS, and geolocation — remote Streamable HTTP, local stdio, or air-gapped self-hosted .ipdb/.mmdb",
   "main": "src/mcp.js",
   "bin": {

@@ -146,7 +146,7 @@ function createApiClient(options = {}) {
 
   const headers = () => ({
     'content-type': 'application/json',
-    'user-agent': 'ipapi.is-mcp/1.0.0',
+    'user-agent': 'ipapi.is-mcp/1.0.1',
     ...(key ? { authorization: `Bearer ${key}` } : {}),
   });
 
