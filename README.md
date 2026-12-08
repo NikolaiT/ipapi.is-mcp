@@ -75,7 +75,7 @@ All tools are strictly read-only (billing and destructive account endpoints are 
 | Tool | What it does |
 |---|---|
 | `lookup_ip` | Enriches an IPv4/IPv6 address with company, org type, ASN, zero-latency PTR `hostname`, geolocation, named VPN, proxy, Tor, datacenter, `egress_service`, crawler, anycast, and abuser feeds. Supports compact summary (default), `toon`, or `json`. |
-| `triage_ips` | Accepts an IP list **or raw log text** (SSH, nginx, firewall, SIEM). Extracts/dedupes public IPs, skips private/bogon for free, enriches in 100-IP bulk batches, and groups threats vs false-positive traps. |
+| `triage_ips` | Accepts an IP list **or raw log text** (SSH, nginx, firewall, SIEM). Extracts/dedupes public IPs, skips private/bogon for free, enriches in 1,000-IP bulk batches, and groups threats vs false-positive traps. |
 | `lookup_asn` | ASN metadata, abuser score, and prefix counts with paginated/capped `prefixes` so large ASNs like `AS15169` never flood context. |
 | `lookup_domain` | Resolves A/AAAA records locally and enriches every public IP. |
 | `check_risk` | Returns a `block` / `challenge` / `allow` verdict with explicit warnings for mobile CGNAT, Starlink, corporate SWGs (Zscaler/Netskope), iCloud Private Relay, anycast, and known crawlers. |

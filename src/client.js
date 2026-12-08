@@ -5,7 +5,7 @@ const path = require('node:path');
 const { isIP } = require('node:net');
 
 const DEFAULT_API = 'https://api.ipapi.is/';
-const BULK_LIMIT = 100;
+const BULK_LIMIT = 1000;
 
 const PRIVATE = [
   /^10\./, /^127\./, /^0\./, /^169\.254\./, /^192\.168\./, /^172\.(1[6-9]|2\d|3[01])\./,
