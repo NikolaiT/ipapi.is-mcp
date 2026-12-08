@@ -5,7 +5,7 @@ const readline = require('node:readline');
 const { createApiClient, createMmdbClient } = require('./client');
 const { TOOLS, executeTool } = require('./tools');
 
-const SERVER_INFO = { name: 'ipapi.is', version: '1.0.1' };
+const SERVER_INFO = { name: 'ipapi.is', version: '1.0.2' };
 const PROTOCOL_VERSIONS = new Set(['2025-06-18', '2025-03-26', '2024-11-05']);
 const DEFAULT_PROTOCOL = '2025-06-18';
 const MAX_HTTP_BODY = 1024 * 1024; // 1 MB
